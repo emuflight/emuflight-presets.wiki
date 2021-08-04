@@ -1,5 +1,5 @@
 # 0.4.0 Preset Templates
-* imperative that in the preset_note, state if feature dynmaic_filter is recommended or not.
+* It's imperative that in the preset_note, it states if Dynamic Gyro Filter (`feature DYNAMIC_FILTER`) is recommended or not.
 
 
 ### Preset Template (non-Helio):
