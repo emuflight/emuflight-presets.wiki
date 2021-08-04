@@ -1,4 +1,6 @@
 # 0.4.0 Preset Templates
+* imperative that in the preset_note, state if feature dynmaic_filter is recommended or not.
+
 
 ### Preset Template (non-Helio):
 ```json
